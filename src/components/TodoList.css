@@ -1,0 +1,169 @@
+/* TodoList.css */
+
+/* 1. Full-screen background with gradient  with background image
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1470&q=80');
+    background-size: cover;
+    background-position: center;
+    font-family: sans-serif;
+} */
+ Make body fill the full page and use flexbox 
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;  
+    align-items: center;    
+    background: url('/src/assets/background.png') no-repeat center center fixed;
+    background-size: cover;  
+    font-family: Arial, sans-serif;
+}
+
+/* To-Do box container styling */
+.todo-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+
+/* 2. Center the container */
+.todo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 400px;
+}
+
+/* Heading */
+.todo-container h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.input-section input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.input-section button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff7e5f;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.input-section button:hover {
+    background-color: #feb47b;
+}
+
+/* Task list */
+.task-list {
+    list-style-type: none;
+    padding: 0;
+    width: 100%;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.task-text {
+    cursor: pointer;
+    word-break: break-word;
+}
+
+/* Buttons for edit and delete */
+.update-btn, .delete-btn {
+    margin-left: 5px;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+}
+
+.update-btn {
+    background-color: #6a82fb;
+    color: white;
+}
+
+.update-btn:hover {
+    background-color: #a2b9fb;
+}
+
+.delete-btn {
+    background-color: #fc5c7d;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #ff7e92;
+}
+
+/* Empty list message */
+.empty-message {
+    margin-top: 20px;
+    color: #555;
+    font-style: italic;
+}
+/* Task text */
+.task-text {
+    cursor: pointer;
+    word-break: break-word;
+    color: #8B0000; /* Dark Red for task text */
+}
+
+/* Completed tasks */
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: gray; /* Overwrites dark red when completed */
+}
+
+
